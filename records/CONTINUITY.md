@@ -30,3 +30,11 @@ Baseline: main at `57c76d64a06bc29cbff55e77f50e168759a911140da7916aa82a22da70323
 - Source gaps: verify full Phase 2 manuscript and exact identity of separately titled v2.0 Final; recover prior reviews and reconcile historical treatments. PR #8 accountability material was on a proposal branch at baseline, not main.
 - Next: Stage 1 source inventory and canonical baseline; then twelve-article crosswalk. Escalate founding authority and ratification questions to the steward. See audit record for priorities and limits.
 - Human disposition: pending. This branch is a proposal for review, not authorization to merge.
+
+## 2026-12-23 — Stage 1 source inventory
+
+Baseline: main at c585c36fdf9ab3fafbc54a7ec8892155166d465444fb35c28af7082fbe71e75e. PR #9 merged as a repository review record, not constitutional adoption.
+- Inventory: records/reviews/CCR-STAGE-1-SOURCE-INVENTORY.md on reviews/stage-1-source-inventory; pinned tree and object IDs, source status, branch-only material and external source gaps.
+- PR #6 has since merged into the ratification proposal branch, not main; PR #8 merged into the authority proposal branch. Recheck ancestry before integration.
+- Library Phase 2 and v2.0 Final located; exact byte identity and historical lineage remain unverified. No constitutional text changed.
+- Next: steward review of inventory; Stage 2 twelve-article crosswalk using pinned sources, with external comparisons blocked where evidence is missing. No adoption or implementation authorized.
