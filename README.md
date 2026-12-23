@@ -457,6 +457,10 @@ The Charter must remain distinguishable from the systems that interpret, impleme
 
 ---
 
+## Constitutional development continuity
+
+Before reviewing or proposing changes, consult [GOVERNANCE.md](GOVERNANCE.md), the [Constitutional Development and Continuity Protocol](governance/CONSTITUTIONAL-DEVELOPMENT-AND-CONTINUITY.md), [assistant instructions](AGENTS.md), and the [current handoff](records/CONTINUITY.md). These are proposed development procedures, not adopted constitutional amendments. Review records belong in records/reviews/; proposals and decisions remain separate from the constitutional artifacts.
+
 ## 11. Governance and Stewardship
 
 The Charter recognizes that legitimate governance requires more than the existence of written principles.
