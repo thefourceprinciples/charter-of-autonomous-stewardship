@@ -30,3 +30,21 @@ Baseline: main at `57c76d64a06bc29cbff55e77f50e168759a911140da7916aa82a22da70323
 - Source gaps: verify full Phase 2 manuscript and exact identity of separately titled v2.0 Final; recover prior reviews and reconcile historical treatments. PR #8 accountability material was on a proposal branch at baseline, not main.
 - Next: Stage 1 source inventory and canonical baseline; then twelve-article crosswalk. Escalate founding authority and ratification questions to the steward. See audit record for priorities and limits.
 - Human disposition: pending. This branch is a proposal for review, not authorization to merge.
+
+
+## 2026-12-25 — Accountable restriction proposal
+
+Baseline: `main` at `c585c36fdf9ab3fafbc54a7ec8892155166d465444fb35c28af7082fbe71e75e`.  
+Working branch: `proposals/accountable-restriction-oversight-001`.
+
+- Read `AGENTS.md`, `GOVERNANCE.md`, `governance/CONSTITUTIONAL-DEVELOPMENT-AND-CONTINUITY.md`, this continuity record, `charter/v0.1`, `charter/v0.2_draft`, and `records/reviews/CCR-AUDIT-001.md`.
+- Confirmed the Charter remains an independent universal instrument; no Fource-specific language was introduced.
+- Added proposal `proposals/amendments/AMD-V02-A09-002.md`, “Principle of Accountable Restriction,” as proposed language only.
+- The proposal builds on Article II §2.29, Article III §§3.43–3.46, Article V §5.47, Article IX, and Article X reporting and redress provisions. It proposes provisional Article IX §§9.217–9.226 after verifying that the current v0.2 Article IX working text reaches §9.216.
+- The proposal distinguishes legitimate restriction from institutional self-protection and addresses necessity, proportionality, accountability-preserving disclosure, independent review, privacy, commercial confidentiality, safety, duration, and retaliation.
+- No constitutional artifact was edited. No adoption, implementation, or human disposition is inferred. The proposal branch and any resulting PR are not constitutional ratification.
+- Review limitations: the full v0.2 draft is a large working document containing extensive article treatments and editorial material; the proposal is not a completed twelve-article crosswalk or legal review. Article XI–XII dependencies remain to be reconciled against authoritative source artifacts.
+
+### Next action
+
+Human review of `AMD-V02-A09-002.md`. Record accept/reject/defer/revise and rationale in a separate decision record. If revised, retain the proposal's history. Do not edit the v0.1 or v0.2 constitutional artifacts or merge/deploy as an adopted amendment without explicit authorization and the repository's legitimate adoption process.
