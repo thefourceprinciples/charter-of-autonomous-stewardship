@@ -48,3 +48,14 @@ Working branch: `proposals/accountable-restriction-oversight-001`.
 ### Next action
 
 Human review of `AMD-V02-A09-002.md`. Record accept/reject/defer/revise and rationale in a separate decision record. If revised, retain the proposal's history. Do not edit the v0.1 or v0.2 constitutional artifacts or merge/deploy as an adopted amendment without explicit authorization and the repository's legitimate adoption process.
+
+
+## 2026-12-25 — Continuous revision proposal
+
+Baseline: main at `d8d9f2e25416f4efb658b6c6a1963762440988c571981e804fe02454314594fa`. Working branch: `proposals/continuous-revision-001`.
+
+- Read AGENTS.md, the continuity protocol, this record, governance guidance, the amendment index guidance and relevant v0.2 provisions (especially Article XII). Added proposed amendment AMD-V02-A12-001 in proposals/amendments/AMD-V02-A12-001.md.
+- The steward endorsed revisability of every principle as circumstances, evidence and collective understanding change; exact wording and adoption remain pending. Proposed additions address recursive review, heightened scrutiny for changes to safeguards, and preservation of dissent and lineage.
+- No constitutional artifact was edited. No adoption, independent review, or implementation is asserted. This is not an exhaustive cross-article audit; the full source and prior reviews require reconciliation before adoption.
+- Open: legitimate amendment authority, independent review thresholds, and the relationship between §§12.1 and 12.7. Human disposition and a documented decision are pending.
+- Next: review the proposal and its cross-article effects; record disposition separately. Preserve historical versions and do not infer adoption from merge.
